@@ -7,10 +7,7 @@
     Computer Engineering Student | AI/ML Enthusiast | Backend Developer
   </p>
 
-  <p>
-    Interested in building intelligent systems, exploring machine learning research, 
-    and developing practical software solutions.
-  </p>
+
 
   <p>
     <a href="mailto:madanbelbase927@gmail.com">Email</a> •
