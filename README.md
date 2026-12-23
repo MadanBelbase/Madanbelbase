@@ -23,17 +23,6 @@
 - 🔬 Interested in **applied ML research, model optimization, and efficient AI systems**
 - ⚙️ Working with **Python, PyTorch, FastAPI, Docker, and JavaScript**
 - 🌱 Learning by **building projects, reading research papers, and contributing to open source** 
----
- 
- 
-### 🎯 Focus Areas
- 
-| 🧠 Machine Learning | ⚡ Efficient AI | 🔧 Backend |
-|:---:|:---:|:---:|
-| Deep learning with PyTorch | Model optimization | APIs with FastAPI |
-| Applied ML research | Retrieval and search systems | Containers with Docker |
- 
----
  
 ### 📊 GitHub Stats
  
