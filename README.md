@@ -5,7 +5,6 @@
   <a href="https://github.com/MadanBelbase">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=2F81F7&center=true&vCenter=true&width=640&lines=Computer+Engineering+Student;AI%2FML+Enthusiast;Backend+Developer;Building+things+from+scratch" alt="Typing SVG">
   </a>
- 
   <br><br>
  
   <a href="mailto:madanbelbase927@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
