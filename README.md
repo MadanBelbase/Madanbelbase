@@ -23,11 +23,6 @@
 - ⚙️ Working with **Python, PyTorch, FastAPI, Docker, and JavaScript**
 - 🌱 Learning by **building projects, reading research papers, and contributing to open source** 
  
-### 📊 GitHub Stats
- 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MadanBelbase&theme=tokyonight&hide_border=true" alt="GitHub streak">
-</div>
  
 ---
  
